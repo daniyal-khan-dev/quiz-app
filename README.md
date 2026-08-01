@@ -50,7 +50,7 @@ quiz-app/
 ## Author
 
 **Daniyal Khan**
-- Protfolio: https://daniyal-khan.com/
+- Portfolio: https://daniyal-khan.com/
 - GitHub: https://github.com/daniyal-khan-dev
 - LinkedIn: www.linkedin.com/in/m-daniyal-khan
 - Email: support@daniyal-khan.com
@@ -58,7 +58,7 @@ quiz-app/
 ## Support
 
 If you have any questions or need help, please:
-- Open on Protfolio
+- Open on Portfolio
 - Open an issue on GitHub
 - Connect on LinkedIn
 - Contact via email
